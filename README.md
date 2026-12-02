@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Projet archivé, repris dans [Pratik](https://github.com/PicselVaot/Pratik)** (`pip install Pratik`).
+> `enter` → `pratik.enter`, `menu` → `pratik.Menu`, `space_number` → `pratik.humanize_number`.
+
+---
+
 # LassaLib
 
 #### _Convenient function set_
