@@ -1,5 +1,5 @@
 > [!WARNING]
-> **Projet archivé, repris dans [Pratik](https://github.com/PicselVaot/Pratik)** (`pip install Pratik`).
+> **Archived project, continued in [Pratik](https://github.com/PicselVaot/Pratik)** (`pip install Pratik`).
 > `enter` → `pratik.enter`, `menu` → `pratik.Menu`, `space_number` → `pratik.humanize_number`.
 
 ---
