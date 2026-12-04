@@ -10,7 +10,7 @@
 
 Author:
 -------
-- [Axelle (LassaInora) VIANDIER](mailto:picselvaot@gmail.com)
+- [Axelle VIANDIER (Picsel)](mailto:picselvaot@gmail.com)
 
 License:
 --------
@@ -38,9 +38,9 @@ Version:
 
 ## Links
 
-- [Personal GitHub](https://github.com/LassaInora)
-- [GitHub project](https://github.com/LassaInora/LassaLib)
-- [Website project](https://lassainora.fr/projets/librairies/LassaLib)
+- [Personal GitHub](https://github.com/PicselVaot)
+- [GitHub project](https://github.com/PicselVaot/LassaLib)
+- [Website](https://picselvaot.fr)
 - [Pypi project](https://pypi.org/project/LassaLib/)
 
 --------

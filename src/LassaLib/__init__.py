@@ -1,7 +1,7 @@
 """Convenient function set
 
 Author:
-    Axelle (LassaInora) VIANDIER
+    Axelle VIANDIER (Picsel)
     picselvaot@gmail.com
 Version:
     3.0.1
